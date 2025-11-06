@@ -1,0 +1,27 @@
+del -f foldername 
+del filename 
+
+
+w -f foldername 
+w filename 
+
+=====================================
+
+- de aduagat la shell.py
+
+
+go <line> <nr> <filename>
+- afiseaza de la linie <line> un nr de lini <nr> din fisierul <filename>
+
+
+=====================================
+
+pe vitor sa fac comenzile mini : 
+
+r - read 
+d - del 
+cls .cl  - clear 
+c - create 
+h - help 
+e - exit 
+-r - restart

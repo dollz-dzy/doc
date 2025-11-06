@@ -1,0 +1,49 @@
+HELP shell.py
+
++----------------------------------------------------------+
++ Pentru main loop                                         +
++----------------------------------------------------------+
+w <arg> <name>
+    <arg>
+        -f 
+        Scriere folder 
+    <name>
+        Numele fisierului sau a folderului.
+
+    ex: 
+
+    w -f foldername 
+    w filename 
+    Nu e nevoie sa puneti .txt la final.
+
+del <arg> <name>
+    <arg>
+        -f 
+        Stergere folder 
+    <name>
+        Numele fisierului sau a folderului
+    
+    ex: 
+
+    del -f foldername 
+    del filename 
+    Nu e nevoie sa puneti .txt la final.
+
+clear 
+    Curata ecrnaul 
+
+help
+    Afiseaza help 
+    
+exit 
+    Inchide programul 
+
++----------------------------------------------------------+
++ Pentru edit mode                                         +
++----------------------------------------------------------+
+
+Sunteti in modul edit cand in loc de main # aveti W # 
+
+Orice scrieti acu e luat ca content la fisier.
+
+Pentru a salva scrieti /es 

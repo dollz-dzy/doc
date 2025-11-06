@@ -1,0 +1,34 @@
+HELP create.py
+
+
+<content> 
+    Cauta in numele fisierului si contentul acestora din /docs 
+    ex:
+    proiecte erori
+
+clear 
+cls 
+    Curata ecranul
+
+read <filename>
+read <folder>/<filename>
+    Afiseaza continutul unui fisier 
+    ex: 
+    read test.txt
+    read python/test.txt
+
+restart
+-r 
+    Reporneste cmd-ul
+
+create 
+    Te duce in modul create din create.py , ce iti permite
+    sa scri fisiere.
+
+exit
+quit 
+q 
+    Inchide programul
+
+help 
+    Afiseaza help
